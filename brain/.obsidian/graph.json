@@ -1,0 +1,17 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    { "query": "path:01-Company", "color": { "a": 1, "rgb": 13130474 } },
+    { "query": "path:02-Projects", "color": { "a": 1, "rgb": 5431378 } },
+    { "query": "path:03-Systems", "color": { "a": 1, "rgb": 3697595 } },
+    { "query": "path:04-Operations", "color": { "a": 1, "rgb": 14842950 } },
+    { "query": "path:05-Decisions", "color": { "a": 1, "rgb": 9109759 } }
+  ],
+  "scale": 1
+}

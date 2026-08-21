@@ -1,0 +1,9 @@
+{
+  "attachmentFolderPath": "07-Reference/attachments",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "readableLineLength": true,
+  "strictLineBreaks": false
+}

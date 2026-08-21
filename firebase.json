@@ -16,6 +16,7 @@
         "**/node_modules/**",
         "**/serviceAccountKey.json",
         "functions/**",
+        "brain/**",
         "admin/**",
         "docs/**",
         "specs/**",

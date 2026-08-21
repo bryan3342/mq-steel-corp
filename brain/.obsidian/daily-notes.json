@@ -1,0 +1,6 @@
+{
+  "folder": "00-Inbox/Daily",
+  "format": "YYYY-MM-DD",
+  "template": "08-Meta/Templates/Daily Note",
+  "autorun": false
+}
